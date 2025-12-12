@@ -1,0 +1,457 @@
+<!-- Save this entire file as index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>MOHAMED ELSAYED — Portfolio & Studio</title>
+
+<!-- Google Fonts (heavy / bold) -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@700;800&family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+
+
+
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="site-content">
+
+<!-- ===== Header / Nav ===== -->
+<header class="header">
+  <div class="container">
+    <a class="brand" href="#home" onclick="navigateTo('home')">
+      <img src="./assets/Untitled-1.png" alt="logo" class="logo" onerror="this.style.display='none'">
+      <h1>MOHAMED ELSAYED</h1>
+    </a>
+
+    <nav class="nav" aria-label="main navigation">
+      <a href="#home" onclick="navigateTo('home')">Home</a>
+      <a href="#about" onclick="navigateTo('about')">About</a>
+      <a href="#services" onclick="navigateTo('services')">Services</a>
+      <a href="#graphic" onclick="navigateTo('graphic')">Graphic</a>
+      <a href="#video" onclick="navigateTo('video')">Editing</a>
+      <a href="#character" onclick="navigateTo('character')">Character Design</a>
+      <a href="#game" onclick="navigateTo('game')">Mini Game</a>
+      <a href="#motion" onclick="navigateTo('motion')">Motion</a>
+      <a href="#animation" onclick="navigateTo('animation')">Animation</a>
+      <a href="#content" onclick="navigateTo('content')">My Content</a>
+      <a href="#contact" onclick="navigateTo('contact')" class="btn-ghost">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO / HOME ===== -->
+<section id="home" class="hero section" aria-label="home">
+  <div class="overlay">
+    <div class="hero-inner container">
+      <div>
+        <h2 class="title">MOHAMED ELSAYED</h2>
+        <p class="subtitle">Jack of All Trades and None of the Luck — Creative Director • Editor • Animator • Content Creator• Graphic Design• Art Director</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" onclick="navigateTo('portfolioAll')">View Portfolio</a>
+          <a class="btn btn-ghost" onclick="navigateTo('services')">Services & Prices</a>
+          <a class="btn btn-ghost" onclick="navigateTo('contact')">Contact Me</a>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:13px;">
+          <strong>Quick filters:</strong>
+          <span class="badge" onclick="openTab('graphic','logos')">Logos</span>
+          <span class="badge" onclick="openTab('graphic','social')">Social</span>
+          <span class="badge" onclick="openTab('video','long')">Long Videos</span>
+          <span class="badge" onclick="openTab('video','shorts')">Shorts</span>
+        </div>
+
+        <!-- Cover now set as hero background (removed inline image) -->
+      </div>
+
+      <div class="center" style="gap:14px">
+        <!-- right column illustration removed (cover moved under text) -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section" style="padding-top:100px">
+  <div class="container">
+    <div class="section">
+      <div class="head">
+        <div>
+          <h2>About Me</h2>
+          <p class="lead"> My name Mohamed ELsayed 16 years old — Founder of Fekra agency and Terax and MEGO TV . Multidisciplinary creative: Branding, Video Editing, Motion Graphics, 2D Animation, 3D basics and content production.</p>
+        </div>
+        <div style="text-align:right;color:var(--muted);font-size:13px">
+          <span style="display:block;font-weight:800">Location:</span>
+          Egypt • Available for remote work
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="profile" style="text-align:center">
+          <img src="./assets/profile_photo.png.png" alt="Mohamed Elsayed" class="profile-img">
+          <div style="margin-top:12px;font-weight:800">Mohamed Elsayed</div>
+          <div style="color:var(--muted);font-size:13px">Founder — Creative Director</div>
+        </div>
+
+        <div class="bio">
+          <h3>What I do</h3>
+          <p style="color:var(--muted)">I craft visual identities, edit and color-grade long-form and short-form videos, animate 2D scenes, and create motion assets that elevate brands and digital content.</p>
+
+          <div style="margin-top:12px">
+            <strong>Core skills</strong>
+            <div class="skills" style="margin-top:8px">
+              <div class="skill">Photoshop</div>
+              <div class="skill">Illustrator</div>
+              <div class="skill">Premiere Pro</div>
+              <div class="skill">After Effects</div>
+              <div class="skill">DaVinci Resolve</div>
+              <div class="skill">Spine / Animate</div>
+              <div class="skill">Moho</div>
+              <div class="skill">Blender (3D)</div>
+              <div class="skill">Python</div>
+              <div class="skill">HTML</div>
+              <div class="skill">CSS</div>
+              <div class="skill">JavaScript</div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn btn-primary" onclick="navigateTo('graphic')">See Graphic Work</a>
+            <a class="btn btn-ghost" onclick="navigateTo('video')">See Editing Work</a>
+            <a class="btn btn-ghost" onclick="navigateTo('contact')">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="head">
+      <h2>Services</h2>
+      <div style="color:var(--muted);font-size:13px">Tailored packages for studios, creators and brands</div>
+    </div>
+
+    <div class="services">
+      <div class="service">
+        <h3>Graphic Design</h3>
+        <p>Logos, Social media posts, Brand identity, Stationary, Print materials.</p>
+      </div>
+      <div class="service">
+        <h3>Video Editing</h3>
+        <p>Long-form editing, Shorts / Reels, Color grading, Sound mixing, Captions & Subtitles.</p>
+      </div>
+      <div class="service">
+        <h3>Motion Graphics</h3>
+        <p>2D kinetic typography, Animated ads, Explainer videos, Titles and lower-thirds.</p>
+      </div>
+      <div class="service">
+        <h3>2D Animation</h3>
+        <p>Character animation, Short scenes, Storyboard to final animation.</p>
+      </div>
+      <div class="service">
+        <h3>3D (basic)</h3>
+        <p>Modeling, quick renders, product visualization and simple animations.</p>
+      </div>
+      <div class="service">
+        <h3>Content Production</h3>
+        <p>Concept, recording, editing and publishing for YouTube, Podcasts & Social.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GRAPHIC DESIGN (with internal tabs) ===== -->
+<section id="graphic" class="section" style="padding-top:80px">
+  <div class="container" style="max-width:1400px">
+    <div class="head">
+      <div>
+        <h2>Graphic Design</h2>
+        <p class="lead">Organized sections: Logos, Social media, Branding.</p>
+      </div>
+      <div style="color:var(--muted);font-size:13px">Filter inside the page</div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="graphic tabs">
+      <button class="tab active" data-target="logos" onclick="switchTab(this,'graphic')">Logos</button>
+      <button class="tab" data-target="social" onclick="switchTab(this,'graphic')">Social Media</button>
+      <button class="tab" data-target="branding" onclick="switchTab(this,'graphic')">Branding</button>
+      <button class="tab" data-target="thumbs" onclick="switchTab(this,'graphic')">YouTube Thumbnails</button>
+    </div>
+
+    <div id="graphic-logos" class="tab-pane">
+      <div class="grid">
+        <!-- Replace image src with your assets -->
+        <article class="card"><img src="./assets/Logo Branding_#briemzo #logo #logodesigner #logomaker #logobrand #online_shopping_store #brandingdesign #branding #لوجو #براندينج_احترافي #لوجو_شوب.jfif" alt="Logo — Brand A" class="lightbox-trigger"><div class="meta"><h4>Logo — Brand A</h4><p>Corporate identity logo.</p></div></article>
+        <article class="card"><img src="./assets/Lux Film Logo Design and Brand Identity.jfif" alt="Logo — Brand B" class="lightbox-trigger"><div class="meta"><h4>Logo — Brand B</h4><p>Modern emblem style.</p></div></article>
+        <article class="card"><img src="./assets/Al Art _ Creative Designs.jfif" alt="Logo — Brand C" class="lightbox-trigger"><div class="meta"><h4>Logo — Brand C</h4><p>Monogram & mark.</p></div></article>
+      </div>
+    </div>
+
+    <div id="graphic-social" class="tab-pane hidden">
+      <div class="grid">
+        <article class="card"><img src="./assets/Untitled-1.png" alt="Instagram Campaign" class="lightbox-trigger"><div class="meta"><h4>Instagram Campaign</h4><p>Brand-driven carousel.</p></div></article>
+        <article class="card"><img src="./assets/دمج-1.png" alt="Ad Poster" class="lightbox-trigger"><div class="meta"><h4>Ad Poster</h4><p>Promotional ad for product.</p></div></article>
+        <article class="card"><img src="./assets/log in or sign up.jfif" alt="Cover Design" class="lightbox-trigger"><div class="meta"><h4>Cover Design</h4><p>YouTube channel cover.</p></div></article>
+        <article class="card"><img src="./assets/Untitled-1.png" alt="Social Media Cover" class="lightbox-trigger"><div class="meta"><h4>Social Media Cover</h4><p>New design for social media.</p></div></article>
+        <article class="card"><img src="./assets/دمج-1.png" alt="Merged Design" class="lightbox-trigger"><div class="meta"><h4>Merged Design</h4><p>Combined image for social media.</p></div></article>
+      </div>
+    </div>
+
+    <div id="graphic-branding" class="tab-pane hidden">
+      <div class="grid">
+        <article class="card"><img src="./assets/Logo Branding_#briemzo #logo #logodesigner #logomaker #logobrand #online_shopping_store #brandingdesign #branding #لوجو #براندينج_احترافي #لوجو_شوب.jfif" alt="REHEARSAL Brand Identity" class="lightbox-trigger"><div class="meta"><h4>REHEARSAL Brand Identity</h4><p>Complete brand identity with logo, color palette, and applications.</p></div></article>
+        <article class="card"><img src="./assets/Lux Film Logo Design and Brand Identity.jfif" alt="Lux Films Brand Identity" class="lightbox-trigger"><div class="meta"><h4>Lux Films Brand Identity</h4><p>Brand mood board with logo variations and merchandise mockups.</p></div></article>
+      </div>
+    </div>
+
+    <div id="graphic-thumbs" class="tab-pane hidden">
+      <div class="grid">
+        <article class="card"><img src="./assets/download (22).jfif" alt="يوتيوب ثمنيل - اللامبالاة" class="lightbox-trigger"><div class="meta"><h4>اللامبالاة</h4><p>تعبير درامي ولافت للنظر.</p></div></article>
+        <article class="card"><img src="./assets/Reda Al Farouk Educational Foundation - Zakaria Ali.jfif" alt="يوتيوب ثمنيل - براية السباق" class="lightbox-trigger"><div class="meta"><h4>براية السباق</h4><p>حماس وسرعة مع تايبوجرافي واضح.</p></div></article>
+        <article class="card"><img src="./assets/YouTube Thumbnail (1).jfif" alt="يوتيوب ثمنيل - المراجعة النهائية" class="lightbox-trigger"><div class="meta"><h4>المراجعة النهائية</h4><p>أجواء مرحة وتشجيعية.</p></div></article>
+        <article class="card"><img src="./assets/youtube thumbail.jfif" alt="يوتيوب ثمنيل - المراجعة الشهرية" class="lightbox-trigger"><div class="meta"><h4>المراجعة الشهرية</h4><p>ألوان زاهية مع عنصر الهاتف.</p></div></article>
+        <article class="card"><img src="./assets/Youtube thumbnail design.jfif" alt="يوتيوب ثمنيل - الطريق الصحيح" class="lightbox-trigger"><div class="meta"><h4>الطريق الصحيح</h4><p>مشهد رحالة بلمسة فكاهية.</p></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO EDITING ===== -->
+<section id="video" class="section">
+  <div class="container">
+    <div class="head">
+      <div><h2>Video Editing</h2><p class="lead">Long-form, Shorts, and Color Grading categories.</p></div>
+      <div style="color:var(--muted);font-size:13px">Examples & breakdowns</div>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-target="long" onclick="switchTab(this,'video')">Long Videos</button>
+      <button class="tab" data-target="shorts" onclick="switchTab(this,'video')">Shorts / Reels</button>
+      <button class="tab" data-target="grading" onclick="switchTab(this,'video')">Color Grading</button>
+    </div>
+
+    <div id="video-long" class="tab-pane">
+      <div class="grid">
+        <article class="card"><img src="./assets/Untitled-1.png" alt="YouTube Documentary" class="lightbox-trigger"><div class="meta"><h4>YouTube Documentary</h4><p>Full edit and sound design.</p></div></article>
+        <article class="card"><img src="./assets/YouTube Thumbnail.jfif" alt="Promo Video" class="lightbox-trigger"><div class="meta"><h4>Promo Video</h4><p>60s brand film.</p></div></article>
+        <article class="card"><img src="./assets/Untitled-1.png" data-video="./assets/تدريب.mp4" alt="Training Edit" class="lightbox-trigger"><div class="meta"><h4>Training Edit</h4><p>Sample edit from التدريب.mp4</p></div></article>
+      </div>
+    </div>
+
+    <div id="video-shorts" class="tab-pane hidden">
+      <div class="grid">
+        <article class="card"><img src="./assets/youtube thumbail.jfif" alt="TikTok Edit" class="lightbox-trigger"><div class="meta"><h4>TikTok Edit</h4><p>Quick cuts & punchy captions.</p></div></article>
+        <article class="card"><img src="./assets/YouTube Thumbnail (1).jfif" alt="Instagram Reels" class="lightbox-trigger"><div class="meta"><h4>Instagram Reels</h4><p>Vertical storytelling.</p></div></article>
+      </div>
+    </div>
+
+    <div id="video-grading" class="tab-pane hidden">
+      <div class="grid">
+        <article class="card"><img src="./assets/Untitled-1.png" alt="Grade — Cinematic" class="lightbox-trigger"><div class="meta"><h4>Grade — Cinematic</h4><p>Log to Rec709 color work.</p></div></article>
+        <article class="card"><img src="./assets/Youtube thumbnail design.jfif" alt="Grade — Vivid" class="lightbox-trigger"><div class="meta"><h4>Grade — Vivid</h4><p>High contrast, warm tones.</p></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHARACTER DESIGN ===== -->
+<section id="character" class="section">
+  <div class="container">
+    <div class="head">
+      <div><h2>Character Design</h2><p class="lead">Selected character art and poses.</p></div>
+      <div style="color:var(--muted);font-size:13px">Custom illustrations & mascots</div>
+    </div>
+
+    <div class="grid">
+      <article class="card"><img src="./assets/04d4ad10-5efc-45ef-a7dc-ce7d690a6ee1.png" alt="Character Pose - Casual" class="lightbox-trigger"><div class="meta"><h4>Casual Pose</h4><p>Standing character with open hands gesture.</p></div></article>
+      <article class="card"><img src="./assets/531574f7-b9e6-4b9e-b6a7-276a96db6377.png" alt="Character Pose - Filmmaker" class="lightbox-trigger"><div class="meta"><h4>Filmmaker Pose</h4><p>Character holding clapperboard.</p></div></article>
+      <article class="card"><img src="./assets/5d440f66-82a6-482a-827d-6427e359c680.png" alt="Character Pose - Mischievous" class="lightbox-trigger"><div class="meta"><h4>Mischievous Pose</h4><p>Confident character with hands on hips.</p></div></article>
+      <article class="card"><img src="./assets/a67b8eb6-279c-4279-8ac6-f8acf3fe467d.png" alt="Character Pose - Crying" class="lightbox-trigger"><div class="meta"><h4>Emotional Pose</h4><p>Crying character expression.</p></div></article>
+      <article class="card"><img src="./assets/b0c3aa08-7f5a-47f5-bbab-bbba5ba7e5c3 (1).png" alt="Character Pose - Happy" class="lightbox-trigger"><div class="meta"><h4>Happy Pose</h4><p>Wide grin character expression.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MINI GAME ===== -->
+<section id="game" class="section">
+  <div class="container">
+    <div class="head">
+      <div><h2>Mini Game</h2><p class="lead">"اختبر ذوقك" — أجب عن 5 أسئلة لنكتشف شخصيتك التصميمية.</p></div>
+      <div style="color:var(--muted);font-size:13px">اختيارات خفيفة بنتيجة كوميدية</div>
+    </div>
+
+    <div class="game-wrap">
+      <div class="game-grid">
+        <div class="game-panel">
+          <h3>How to play</h3>
+          <p style="color:var(--muted);margin:8px 0">اختر إجابة واحدة في كل سؤال. في النهاية نعرض لك وصف الشخصية المناسبة لذوقك.</p>
+          <div class="game-stats">
+            <div>Question: <span id="gStep">0</span>/5</div>
+            <div>Time: <span id="gTime">0</span>s</div>
+            <div>Result mood: <span id="gMood">—</span></div>
+          </div>
+          <div class="game-btns">
+            <button class="game-btn" id="gStart">Start</button>
+            <button class="game-btn secondary" id="gReset">Restart</button>
+          </div>
+          <p style="color:var(--muted);margin-top:10px;font-size:13px">Tip: جاوب بصراحة عشان النتيجة تكون مضحكة ومناسبة ليك.</p>
+        </div>
+
+        <div class="game-canvas-wrap">
+          <div class="quiz-card">
+            <div class="quiz-question" id="gQuestion">Ready?</div>
+            <div class="quiz-options" id="gOptions"></div>
+            <div class="quiz-progress"><span id="gProgress"></span></div>
+            <div class="quiz-result hidden" id="gResult"></div>
+          </div>
+
+          <div class="puzzle-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+              <div style="font-weight:800">Sliding Puzzle (1 → 8)</div>
+              <div style="color:var(--muted);font-size:13px">حرّك البلاطات بالفراغ</div>
+            </div>
+            <div class="game-stats" style="margin-top:8px">
+              <div>Moves: <span id="pMoves">0</span></div>
+              <div>Time: <span id="pTime">0</span>s</div>
+              <div>Best: <span id="pBest">—</span></div>
+            </div>
+            <div class="game-btns">
+              <button class="game-btn" id="pShuffle">Shuffle</button>
+              <button class="game-btn secondary" id="pReset">Reset</button>
+            </div>
+            <div class="puzzle-board" id="pBoard" aria-label="Sliding puzzle board"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== MOTION GRAPHICS ===== -->
+<section id="motion" class="section">
+  <div class="container">
+    <div class="head"><div><h2>Motion Graphics</h2><p class="lead">Animated ads, text, and explainer pieces.</p></div></div>
+    <div class="grid">
+      <article class="card"><img src="./assets/Untitled-1.png" alt="Kinetic Typography" class="lightbox-trigger"><div class="meta"><h4>Kinetic Typography</h4><p>Title sequences & intros.</p></div></article>
+      <article class="card"><img src="./assets/hero_background.png.png" alt="Animated Ad" class="lightbox-trigger"><div class="meta"><h4>Animated Ad</h4><p>Social ad animation.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2D ANIMATION ===== -->
+<section id="animation" class="section">
+  <div class="container">
+    <div class="head"><div><h2>2D Animation</h2><p class="lead">Character scenes, short animations.</p></div></div>
+    <div class="grid">
+      <article class="card"><img src="./assets/04d4ad10-5efc-45ef-a7dc-ce7d690a6ee1.png" alt="Character Scene" class="lightbox-trigger"><div class="meta"><h4>Character Scene</h4><p>Storyboard to final.</p></div></article>
+      <article class="card"><img src="./assets/531574f7-b9e6-4b9e-b6a7-276a96db6377.png" alt="Short Clip" class="lightbox-trigger"><div class="meta"><h4>Short Clip</h4><p>Loopable scene.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3D ===== -->
+<section id="3d" class="section">
+  <div class="container">
+    <div class="head"><div><h2>3D & Renders</h2><p class="lead">Quick product visuals and simple 3D animations.</p></div></div>
+    <div class="grid">
+      <article class="card"><img src="./assets/Untitled-1.png" alt="Product Render" class="lightbox-trigger"><div class="meta"><h4>Product Render</h4><p>Studio render.</p></div></article>
+    </div>
+  </div>
+</section>
+</section>
+
+<!-- Lightbox modal (hidden by default) -->
+<div id="lightbox" class="lb-overlay" aria-hidden="true">
+  <div class="lb-content" role="dialog" aria-modal="true">
+    <button class="lb-close" aria-label="Close">×</button>
+    <div class="lb-inner">
+      <!-- video element will be injected here -->
+    </div>
+    <div class="lb-caption"></div>
+  </div>
+</div>
+
+<!-- ===== MY CONTENT (radio / episodes) ===== -->
+<section id="content" class="section">
+  <div class="container">
+    <div class="head"><div><h2>My Content</h2><p class="lead">Podcast episodes, YouTube uploads, BTS clips and highlights.</p></div></div>
+
+    <div class="grid">
+      <article class="card"><img src="./assets/لايف مراجعة شهر أكتوبر _ أولى ثانوي ٢٠٢٦ _ مع أ_ محمد صلاح.jfif" alt="Episode #01" class="lightbox-trigger"><div class="meta"><h4>Episode #01</h4><p>Behind the studio — 28min</p></div></article>
+      <article class="card"><img src="./assets/YouTube Thumbnail.jfif" alt="BTS Clip" class="lightbox-trigger"><div class="meta"><h4>BTS Clip</h4><p>Short highlight.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="head"><div><h2>Contact</h2><p class="lead">For bookings, collaborations or general questions.</p></div></div>
+
+    <div style="display:grid;grid-template-columns:1fr 360px;gap:18px">
+      <div>
+        <div class="contact-card">
+          <form id="contactForm" onsubmit="handleContact(event)">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Your name" required>
+              <input type="text" name="email" placeholder="Email or WhatsApp number" required>
+            </div>
+            <div style="margin-top:10px">
+              <input type="text" name="subject" placeholder="Subject" required>
+            </div>
+            <div style="margin-top:10px">
+              <textarea name="message" placeholder="Write your message..." required></textarea>
+            </div>
+            <div style="margin-top:12px;display:flex;gap:10px">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <button class="btn btn-ghost" type="button" onclick="copyEmail()">Copy Email</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <aside>
+        <div class="contact-card">
+          <h3 style="margin-top:0">Quick Contacts</h3>
+          <p style="color:var(--muted);margin:6px 0">Email: <a href="mailto:mohamed.elsayed.official14@gmail.com" target="_blank" rel="noopener noreferrer"><strong id="emailText">mohamed.elsayed.official14@gmail.com</strong></a></p>
+          <p style="color:var(--muted);margin:6px 0">WhatsApp: <a href="https://wa.me/201274413563" target="_blank" rel="noopener noreferrer"><strong>01274413563</strong></a></p>
+          <p style="color:var(--muted);margin:6px 0">Instagram: <a href="https://instagram.com/mohamed.elsayed.officiall" target="_blank" rel="noopener noreferrer"><strong>@mohamed.elsayed.officiall</strong></a></p>
+          <div style="margin-top:10px">
+            <a class="btn btn-primary" href="#" onclick="openWhatsApp()">Message on WhatsApp</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div style="font-weight:800">© <span id="yearFoot"></span> MOHAMED ELSAYED — Fekra</div>
+      <div style="color:var(--muted)">@ All rights reserved • Designed & Produced by ME</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Scripts ===== -->
+<!-- Lightbox modal (hidden by default) -->
+<div id="lightbox" class="lb-overlay" aria-hidden="true">
+  <div class="lb-content" role="dialog" aria-modal="true">
+    <button class="lb-close" aria-label="Close">×</button>
+    <div class="lb-inner">
+      <!-- video element will be injected here -->
+    </div>
+    <div class="lb-caption"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
